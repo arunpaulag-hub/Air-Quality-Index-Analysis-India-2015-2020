@@ -1,92 +1,114 @@
-# 🌍 Breathing India: Air Quality Index of India (2015-2020)
+# Air Quality Index Analysis - India (2015-2020)
 
-A Power BI dashboard analyzing Air Quality Index (AQI) across Indian cities from 2015 to 2020. Visualizes pollution trends, most polluted / cleanest cities, seasonal patterns, and the road to clean air.
+## 📊 Dashboard Overview
+An interactive Power BI dashboard analysing Air Quality (AQI) across 26 Indian cities over 6 years.
 
-## Dashboard Preview
+- **Total Records:** 29,531 days
+- **Period:** 2015-2020
+- **Cities:** 26 cities
+- **Source:** CPCB (Central Pollution Control Board)
+
+## 📸 Dashboard Preview
 
 ![Page 1 - Air Quality Index Of Cities](Dashboard_page1.png)
 
 ![Page 2 - Breathing India](Dashboard_page2.png)
 
-## 📊 Dashboard Overview
+## 📄 Pages
 
-- **Total Records:** 29,531 days
-- **Period:** 2015 - 2020
-- **Cities Covered:** 26 cities including Ahmedabad, Delhi, Patna, Gurugram, Lucknow, Kolkata, Mumbai, Bengaluru, Chennai, Kochi, Thiruvananthapuram, Aizawl, Shillong
-- **Tool:** Power BI Desktop
+### Page 1 - Air Quality Index Of Cities
+- City-wise AQI comparison (Bar Chart)
+- Quarter-wise trend (Line Chart)
+- AQI Bucket distribution (Donut Chart)
+- KPI Cards - Average PM2.5 and % Unsafe Days
+- Slicers - City & Year
 
-### 📄 Pages
-1.  **Air Quality Index Of Cities** - City-wise AQI, AQI Bucket distribution, Quarterly trend, PM2.5 & Unsafe Days %
-2.  **Breathing India: Insights And The Road To Clean Air** - 7 Key Insights + Solutions
+### Page 2 - Breathing India
+- 7 Key Insights with numbers
+- Storytelling page - Why North India is more polluted, Winter effect, COVID effect
 
-## 🔑 Key Insights
+## 🔍 Key Insights
 
-**1. Ahmedabad is The Most Polluted City**
-Highest average AQI of *452.1 - Severe*. Out of 1,334 days with AQI data (total 2,009 rows), 638 days (47.8%) were Severe in Raw Data. This is almost double of Delhi.
+### 1. Ahmedabad Is The Most Polluted City
+- Ahmedabad has the highest Average AQI: 452.1 - Severe category
+- Out of 1334 days of data, 638 days (47.8%) were Severe
+- Reason: Industrial pollution, textile and chemical factories, and dust from construction
+- Followed by Delhi (259.5), Patna (240.8), Gurugram (225.1), Lucknow (218.0)
 
-**2. North India is More Polluted Than South India**
-Top 5 polluted: Ahmedabad (452.1), Delhi (259.5), Patna (240.8), Gurugram (225.1), Lucknow (218.0) - all North / West India.
-Cleaner South: Thiruvananthapuram (75.9), Coimbatore (73.0), Bengaluru (94.3).
+### 2. North India Is More Polluted Than South India
+- Top 5 polluted cities are all in North / West India
+- South cities like Thiruvananthapuram (75.9), Coimbatore (73.0), Bengaluru (94.3) are much cleaner
 
-**3. Cleanest City is Aizawl**
-Lowest average AQI of **34.8 - Good**. 75% of days are Good(85 out of 113 days). Shillong (53.8) is 2nd cleanest. Reason: Less industries, more trees, less vehicles.
+### 3. Aizawl Is The Cleanest City
+- Aizawl has the lowest average AQI: 34.8 - Good
+- 75% of days are Good. Shillong (53.8) is the second cleanest
+- Reason: Less industries, more trees, less vehicles
 
-**4. Winter is The Most Dangerous Season**
-Worst month: **November (Avg AQI 235)**, followed by January (225.5) & December (222). Best month: **July (124.4)** - Monsoon washes pollution. Reason: Cold air traps pollution + Diwali crackers + stubble burning.
+### 4. Winter Is The Most Dangerous Season
+- November is the worst month - Average AQI 235
+- January (225.5) and December (222) follow
+- Best month is July (124.4) - Monsoon rain washes the pollution
+- Reason: Cold air traps pollution, plus Diwali crackers and stubble burning
 
-**5. Only 4.5% of Days Are Good**
-Out of 29,531 days:
-- Good: 4.55% (1,343 days)
-- Satisfactory: 29.3% (8,654 days)
-- Moderate: 39.46% (11,652 days)
-- Poor: 11.96% (3,532 days)
-- Very Poor: 7.91% (2,337 days)
-- Severe: 6.82% (2,013 days)
-- **Poor + Very Poor + Severe = 26.7%** - 1 in 4 days is dangerous to breathe.
+### 5. Only 4.5% Days Are Good
+- Out of 29,531 days, Good days account for only 4.5%
+- Moderate days account for 39.5%
+- Poor + Very Poor + Severe = 26.7%
+- This means 1 in 4 days is dangerous for breathing
 
-**6. Air Quality Improved in 2020**
-Average AQI in 2016 was **205.1**, in 2020 (Jan-July) dropped to **114**. Reason: COVID lockdown stopped vehicles & factories. Proves controlling pollution can clean the air.
+### 6. COVID Lockdown Cleaned The Air
+- Average AQI in 2016 was 205, in 2020 it dropped to 114
+- Reason: COVID lockdown stopped vehicles and factories
+- This proves that if we control pollution, the air can become clean
 
-**7. Main Pollutants Are PM2.5 & CO**
-AQI has strongest correlation with **CO (0.70)** and **PM2.5 (0.61)**. Average PM2.5: **66.23 µg/m³**. Percentage of Unsafe Days: **66.15%**. Main sources: Vehicle smoke, factory smoke, dust.
+### 7. PM2.5 & CO Are The Main Culprits
+- Correlation with AQI:
+    - CO: 0.70
+    - PM2.5: 0.61
+- Average PM2.5: 66.23 µg/m³
+- Unsafe Days: 66.15%
+- This means vehicle smoke, factory smoke, and dust are the main reasons for pollution
 
-## 💡 Solutions - How Can We Improve?
+## ✅ Recommendations
 
-**For Ahmedabad & Delhi:**
-- Strict pollution filters in factories, control chemical waste
-- Control construction dust - water spraying, covering
-- In winter (Nov-Jan), reduce old vehicles, apply odd-even rule
+### For Government
+- Strict control on stubble burning in Punjab / Haryana
+- Promote electric vehicles in Delhi-NCR
+- Increase green cover in North India
 
-**For Government:**
-- Increase public transport, Metro, EV buses
-- Increase green cover - Plant 1 lakh trees
-- Give machines / subsidy to farmers instead of stubble burning
-- Install real-time AQI display boards
+### For People
+- Wear N95 mask on high AQI days (AQI > 200)
+- Use air purifier in winter
+- Avoid morning walk when AQI is Severe
 
-**For People:**
-- On AQI 200+ days, use N95 mask, avoid morning walks
-- For short distance, use cycle, do car pooling
-- Do not burn waste, reduce crackers
-
-**For Industries:**
-- Use clean fuel (CNG / Electric), increase solar energy, reduce coal
+### For Industries
+- Install pollution control equipment
+- Shift to cleaner fuel
 
 ## 📁 Dataset / Columns
-
-| Column | Description |
-| :--- | :--- |
-| City | 26 Indian Cities |
-| Date | (01-Jan-2015 to 01-July-2020) |
-| PM2.5, PM10 | Particulate Matter (µg/m³) |
-| NO, NO2, NOx, NH3 | Nitrogen compounds |
-| CO | Carbon Monoxide |
-| SO2, O3 | Sulphur Dioxide, Ozone |
-| Benzene, Toluene, Xylene | VOCs |
-| AQI | Air Quality Index |
-| AQI_Bucket | Good, Satisfactory, Moderate, Poor, Very Poor, Severe |
+- City, Date, PM2.5, PM10, NO, NO2, NOx, NH3, CO, SO2, O3, Benzene, Toluene, Xylene, AQI, AQI_Bucket, Unsafe Days
 
 ## 🛠️ Tools Used
 
-- Power BI Desktop
-- DAX / Power Query
-- Excel / CSV - Data Cleaning
+### Power BI Desktop - Dashboard
+- Power Query - To load Cleaned_Data
+- Calculated Column:
+    - `Unsafe Days` - Marked as Unsafe if AQI > 100
+- Measures / Cards Used:
+    - Amount Of Most Toxic Particle - Average PM2.5 = 66.23 µg/m³
+    - Percentage Of Unsafe Days = 66.15%
+- Visuals Used:
+    - KPI Cards - PM2.5 (66.23), Percentage Of Unsafe Days (66.15%)
+    - Bar Chart - Air Quality Index Of Cities
+    - Line Chart - Air Quality Index Each Quarter
+    - Donut Chart - Air Quality Bucket (Total 29.531K rows)
+    - Slicers - City & Year (2015-2020)
+    - Text Box - Insights 1 to 7 (Page 2 - Breathing India)
+
+### Microsoft Excel - Data Cleaning
+- `=AVERAGEIF()` - To fill blank values with city-wise average
+- `=IF()` - Nested IF to fill AQI_Bucket
+- Format Cells - All values to 2 decimal places
+
+## ✅ Conclusion
+Out of 29,531 days, 66.15% days were unsafe. North India is highly polluted, especially in winter. Cleanest city is Aizawl. COVID lockdown proved air can be cleaned if traffic and industry pollution is controlled.
