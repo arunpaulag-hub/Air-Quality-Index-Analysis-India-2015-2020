@@ -2,7 +2,11 @@
 
 A Power BI dashboard analyzing Air Quality Index (AQI) across Indian cities from 2015 to 2020. Visualizes pollution trends, most polluted / cleanest cities, seasonal patterns, and the road to clean air.
 
+## Dashboard Preview
 
+![Page 1 - Air Quality Index Of Cities](Dashboard_page1.png)
+
+![Page 2 - Breathing India](Dashboard_page2.png)
 
 ## 📊 Dashboard Overview
 
