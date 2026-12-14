@@ -2,6 +2,8 @@
 
 A Power BI dashboard analyzing Air Quality Index (AQI) across Indian cities from 2015 to 2020. Visualizes pollution trends, most polluted / cleanest cities, seasonal patterns, and the road to clean air.
 
+
+
 ## 📊 Dashboard Overview
 
 - **Total Records:** 29,531 days
@@ -23,7 +25,7 @@ Top 5 polluted: Ahmedabad (452.1), Delhi (259.5), Patna (240.8), Gurugram (225.1
 Cleaner South: Thiruvananthapuram (75.9), Coimbatore (73.0), Bengaluru (94.3).
 
 **3. Cleanest City is Aizawl**
-Lowest average AQI of **34.8 - Good**. 75.2% of days are Good(85 out of 113 days). Shillong (53.8) is 2nd cleanest. Reason: Less industries, more trees, less vehicles.
+Lowest average AQI of **34.8 - Good**. 75% of days are Good(85 out of 113 days). Shillong (53.8) is 2nd cleanest. Reason: Less industries, more trees, less vehicles.
 
 **4. Winter is The Most Dangerous Season**
 Worst month: **November (Avg AQI 235)**, followed by January (225.5) & December (222). Best month: **July (124.4)** - Monsoon washes pollution. Reason: Cold air traps pollution + Diwali crackers + stubble burning.
@@ -39,7 +41,7 @@ Out of 29,531 days:
 - **Poor + Very Poor + Severe = 26.7%** - 1 in 4 days is dangerous to breathe.
 
 **6. Air Quality Improved in 2020**
-Average AQI in 2016 was **205.1**, in 2020 (Jan-July) dropped to **114.3**. Reason: COVID lockdown stopped vehicles & factories. Proves controlling pollution can clean the air.
+Average AQI in 2016 was **205.1**, in 2020 (Jan-July) dropped to **114**. Reason: COVID lockdown stopped vehicles & factories. Proves controlling pollution can clean the air.
 
 **7. Main Pollutants Are PM2.5 & CO**
 AQI has strongest correlation with **CO (0.70)** and **PM2.5 (0.61)**. Average PM2.5: **66.23 µg/m³**. Percentage of Unsafe Days: **66.15%**. Main sources: Vehicle smoke, factory smoke, dust.
